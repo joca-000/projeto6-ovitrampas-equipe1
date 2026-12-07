@@ -1,0 +1,47 @@
+/* Estados de acesso: tela de login sem menu lateral e perfil do usuário */
+body.logged-out #sidebar,
+body.logged-out header {
+  display: none;
+}
+body.logged-out .app {
+  margin-left: 0;
+}
+body.logged-out main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body.logged-out .login {
+  margin: 0 auto;
+  width: 100%;
+}
+.demo-access {
+  display: grid;
+  gap: 8px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #e4e8dc;
+}
+.demo-access .sample-caption {
+  margin: 0 0 4px;
+}
+#profile-initial {
+  background: #e0e8d8;
+  color: #446143;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+.profile .signout {
+  font-size: 11px;
+  color: var(--muted);
+}
+.profile:hover .signout {
+  color: var(--ink);
+  text-decoration: underline;
+}
