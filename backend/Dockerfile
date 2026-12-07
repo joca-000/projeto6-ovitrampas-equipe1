@@ -5,6 +5,11 @@
 # AWS): o CodeBuild não esbarra no limite de downloads anônimos do Docker Hub.
 FROM public.ecr.aws/docker/library/python:3.12-slim
 
+# Dependências nativas do OpenCV usado pelo leitor YOLO (sem interface gráfica).
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libxcb1 libxext6 libxrender1 libsm6 libgl1 libglib2.0-0 \
+    && rm -rf /var/lib/apt/lists/*
+
 # PYTHONUNBUFFERED=1: o print/log sai na hora (senão o CloudWatch recebe atrasado).
 # PYTHONDONTWRITEBYTECODE=1: não cria arquivos .pyc dentro do contêiner.
 ENV PYTHONUNBUFFERED=1 \

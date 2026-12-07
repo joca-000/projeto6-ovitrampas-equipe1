@@ -1,0 +1,260 @@
+:root {
+  --heading: "DM Sans", system-ui, sans-serif;
+}
+h1,
+h2,
+h3,
+.brand,
+.metric strong,
+.login h1,
+.login .brand,
+.count-box strong {
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+h1 {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+h2 {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+.botanical-hero h1 {
+  font-size: 36px;
+  line-height: 1.2;
+  max-width: 500px;
+  font-weight: 700;
+}
+.metric strong {
+  font-size: 30px;
+  letter-spacing: -1px;
+  font-weight: 600;
+}
+.brand {
+  padding: 0 5px;
+}
+.brand-logo {
+  width: 193px;
+  height: auto;
+  display: block;
+  max-width: 100%;
+}
+.profile-photo {
+  object-fit: cover;
+  object-position: center 38%;
+  width: 38px;
+  height: 38px;
+  border: 2px solid #fffdf8;
+  box-shadow: 0 0 0 1px #cddbc6;
+}
+.header-right .profile-photo {
+  width: 34px;
+  height: 34px;
+}
+.login .brand-logo {
+  width: 205px;
+}
+.login h1 {
+  font-size: 28px;
+  line-height: 1.25;
+}
+.recife-map-block {
+  min-width: 0;
+}
+.map.recife-map,
+.territory-layout .map.recife-map {
+  height: auto !important;
+  width: 100%;
+  margin: 0;
+  position: relative;
+  background: #f6f3e9;
+  aspect-ratio: 1613/975;
+  overflow: hidden;
+  border: 1px solid #dce2d2;
+  border-radius: 8px;
+}
+.map.recife-map .recife-base {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.map.recife-map .map-expand {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  left: auto;
+  top: auto;
+  width: auto;
+  height: auto;
+  transform: none;
+  border: 1px solid #bdcdb6;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px #263e2920;
+  background: #fffdf7f0;
+  color: #365b45;
+  padding: 8px 11px;
+  font:
+    600 11px "DM Sans",
+    sans-serif;
+  min-height: 34px;
+}
+.map-area-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 13px;
+}
+.area-chip {
+  background: #fffdf7;
+  border: 1px solid #d6dfca;
+  border-radius: 6px;
+  color: #64765a;
+  padding: 8px 9px;
+  font-size: 10px;
+  font-weight: 500;
+  min-height: 34px;
+  cursor: pointer;
+}
+.area-chip.selected {
+  background: #e2ecd9;
+  border-color: #9eb38c;
+  color: #365b45;
+  font-weight: 700;
+}
+.map-caption {
+  font-size: 9px;
+  line-height: 1.6;
+  color: #6c7c63;
+  margin: 9px 0 0;
+}
+.territory-layout {
+  grid-template-columns: minmax(0, 1.65fr) minmax(280px, 1fr);
+}
+.map-dialog {
+  width: min(1300px, 94vw);
+  max-width: 94vw;
+  max-height: 94vh;
+  border: 1px solid #d2ddc7;
+  border-radius: 12px;
+  padding: 20px;
+  background: #fcfaf3;
+  color: #365b45;
+  box-shadow: 0 20px 100px #15341e55;
+}
+.map-dialog::backdrop {
+  background: #1b30236e;
+  backdrop-filter: blur(3px);
+}
+.map-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+.map-dialog > img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 7px;
+}
+.map-dialog .btn {
+  min-height: 38px;
+}
+.area-detail {
+  align-items: flex-start;
+  gap: 10px;
+}
+.area-detail h3 {
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+}
+.botanical-hero .subtitle {
+  max-width: 450px;
+}
+@media (min-width: 1450px) {
+  .botanical-hero h1 {
+    font-size: 41px;
+  }
+  .metric strong {
+    font-size: 33px;
+  }
+}
+@media (max-width: 1100px) {
+  .brand-logo {
+    width: 177px;
+  }
+  .botanical-hero h1 {
+    font-size: 31px;
+  }
+  .metric strong {
+    font-size: 28px;
+  }
+  .territory-layout {
+    grid-template-columns: 1fr;
+  }
+  .map.recife-map {
+    min-height: 0;
+  }
+  .area-chip {
+    font-size: 10px;
+  }
+}
+@media (max-width: 800px) {
+  #sidebar .brand-logo {
+    width: 158px;
+    height: 44px;
+    object-fit: contain;
+    object-position: left center;
+  }
+  .brand {
+    padding: 0;
+  }
+  h1 {
+    font-size: 27px;
+    line-height: 1.25;
+  }
+  .botanical-hero h1 {
+    font-size: 32px;
+    max-width: 310px;
+  }
+  .metric strong {
+    font-size: 29px;
+  }
+  h2 {
+    font-size: 17px;
+  }
+  .territory-layout {
+    grid-template-columns: 1fr;
+  }
+  .map-area-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .area-chip {
+    font-size: 11px;
+    padding: 9px;
+    min-height: 38px;
+  }
+  .map-dialog {
+    padding: 14px;
+  }
+  .map-dialog-head h2 {
+    font-size: 15px;
+  }
+  .area-detail {
+    flex-wrap: wrap;
+  }
+  .login h1 {
+    font-size: 28px;
+  }
+  .map.recife-map .map-expand {
+    font-size: 10px;
+    padding: 5px 8px;
+    right: 6px;
+    bottom: 6px;
+  }
+}

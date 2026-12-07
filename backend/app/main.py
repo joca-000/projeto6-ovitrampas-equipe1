@@ -19,6 +19,10 @@ import os
 import psycopg  # conversa com o PostgreSQL
 import redis    # conversa com o Redis (e com o Valkey da AWS, que fala o mesmo protocolo)
 from fastapi import FastAPI, Response
+from fastapi.middleware.cors import CORSMiddleware
+from app.auth import router as auth_router
+from app.admin import router as admin_router
+from app.inference import router as inference_router
 
 log = logging.getLogger("api")
 logging.basicConfig(level=logging.INFO)
@@ -26,6 +30,12 @@ logging.basicConfig(level=logging.INFO)
 # O objeto "app" é o programa inteiro. O uvicorn recebe os pedidos HTTP da
 # rede e entrega cada um para ele.
 app = FastAPI(title="Ovitrampas API")
+origins = [x.strip() for x in os.environ.get("CORS_ALLOWED_ORIGINS", "http://localhost:5500,http://127.0.0.1:5500").split(",") if x.strip()]
+app.add_middleware(CORSMiddleware, allow_origins=origins, allow_credentials=False,
+                   allow_methods=["GET", "POST", "PATCH", "OPTIONS"], allow_headers=["Authorization", "Content-Type"])
+app.include_router(auth_router)
+app.include_router(admin_router)
+app.include_router(inference_router)
 
 
 def _env_bool(nome: str, padrao: bool = False) -> bool:

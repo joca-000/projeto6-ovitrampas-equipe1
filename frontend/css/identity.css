@@ -1,0 +1,546 @@
+/* Identidade derivada das referências do Projeto Ovitrampas. */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap");
+:root {
+  --ivory: #f8f5ed;
+  --paper: #fffdf8;
+  --sage: #dfe7da;
+  --forest: #365b45;
+  --leaf: #8ca18b;
+  --green: var(--forest);
+  --dark: #284633;
+  --ink: #344c3a;
+  --muted: #687766;
+  --bg: var(--ivory);
+  --line: #dfe3d5;
+  --orange: #a27740;
+  --heading: "DM Sans", system-ui, sans-serif;
+}
+body {
+  background-color: var(--ivory);
+  background-image: radial-gradient(
+    ellipse at 100% 0,
+    #dfe7da55,
+    transparent 48%
+  );
+}
+#sidebar {
+  background: #fcfaf3;
+  border-color: #dee3d5;
+}
+#sidebar:after {
+  content: "";
+  position: absolute;
+  left: -30px;
+  bottom: 125px;
+  width: 200px;
+  height: 285px;
+  background: url("../assets/botanical.svg") center/contain no-repeat;
+  opacity: 0.17;
+  pointer-events: none;
+}
+#sidebar > * {
+  position: relative;
+  z-index: 1;
+}
+.brand {
+  color: var(--forest);
+  font-family: var(--heading);
+  font-weight: 700;
+  font-size: 34px;
+  letter-spacing: -1px;
+}
+.brand .ai {
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+}
+.brand small {
+  color: #697c64;
+  letter-spacing: 1.1px;
+}
+.mark {
+  background: var(--forest);
+  border-radius: 50% 50% 44% 44%;
+  box-shadow: inset 0 0 0 3px #78917a;
+  font-family: "DM Sans", sans-serif;
+}
+.workspace {
+  background: #edf0e5;
+  border-color: #dce3d3;
+}
+.workspace small,
+.nav-label {
+  color: #6d7c67;
+}
+nav a {
+  color: #677763;
+}
+nav a.active {
+  background: #e3eadb;
+  color: #365b45;
+}
+nav b {
+  background: #ccdaba;
+  color: #385634;
+}
+.prototype {
+  background: #f7f7ed;
+  border-color: #dde3d2;
+}
+.profile {
+  background: transparent;
+}
+.avatar {
+  background: #e0e8d8;
+  color: #446143;
+}
+.live {
+  background: #6f8b61;
+}
+header {
+  background: #fcfaf3e8;
+  border-color: #dfe3d5;
+}
+.demo-pill {
+  background: #f2f3e9;
+  color: #58714e;
+  border-color: #d6dfcd;
+}
+.breadcrumb {
+  color: #707e68;
+}
+.breadcrumb b {
+  color: #3e573f;
+}
+h1 {
+  font-family: var(--heading);
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+  line-height: 1.1;
+  color: var(--forest);
+}
+h2 {
+  font-family: var(--heading);
+  font-size: 22px;
+  letter-spacing: -0.35px;
+  font-weight: 700;
+  color: #39563e;
+}
+h3 {
+  color: #426047;
+}
+.eyebrow {
+  color: #687f5b;
+  letter-spacing: 2px;
+  font-size: 9px;
+}
+.subtitle {
+  color: #66745f;
+  line-height: 1.7;
+}
+.page-head {
+  padding: 4px 0 15px;
+  border-bottom: 1px solid #d9e0cf;
+  margin-bottom: 25px;
+}
+.page-head:not(.botanical-hero) h1 {
+  margin-top: 9px;
+}
+.botanical-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid #e1e4d5;
+  background: #faf7ee;
+  border-radius: 12px;
+  padding: 28px 30px;
+  min-height: 245px;
+  gap: 12px;
+}
+.botanical-hero:before {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 360px;
+  right: -40px;
+  top: -55px;
+  background: #dce5d5;
+  border-radius: 60% 40% 38% 62%/44% 58% 42% 56%;
+  z-index: -1;
+  opacity: 0.8;
+}
+.botanical-hero:after {
+  content: "";
+  position: absolute;
+  width: 175px;
+  height: 250px;
+  right: -36px;
+  top: -53px;
+  background: url("../assets/botanical.svg") center/contain no-repeat;
+  z-index: -1;
+  transform: rotate(150deg);
+  opacity: 0.5;
+}
+.page-intro {
+  position: relative;
+  z-index: 1;
+}
+.botanical-hero .page-intro {
+  width: 58%;
+  max-width: 590px;
+}
+.botanical-hero h1 {
+  font-size: 43px;
+  max-width: 480px;
+  margin: 10px 0 13px;
+}
+.botanical-hero .subtitle {
+  max-width: 440px;
+  font-size: 12px;
+}
+.botanical-hero .actions {
+  margin-top: 22px;
+}
+.hero-illustration {
+  width: 40%;
+  max-width: 345px;
+  mix-blend-mode: multiply;
+  object-fit: contain;
+  position: relative;
+  z-index: 0;
+}
+.btn {
+  color: #466240;
+  border-color: #cdd7c0;
+  border-radius: 7px;
+  background: #fffdf7;
+  min-height: 40px;
+}
+.btn.primary {
+  background: #3d6248;
+  border-color: #3d6248;
+  color: #fffdf4;
+  box-shadow: 0 3px 6px #365b4510;
+}
+.btn.primary:hover {
+  background: #2f513a;
+}
+.btn:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #698856;
+  outline-offset: 3px;
+}
+.filters select,
+.filters input {
+  background: #fffdf7;
+  border-color: #d8dfcc;
+  color: #4d6346;
+}
+.filters {
+  margin-bottom: 22px;
+}
+.filter-note {
+  color: #6e7f65;
+}
+.metric {
+  background: var(--paper);
+  border-color: #dce2d1;
+  box-shadow: 0 4px 15px #465c3b03;
+  border-radius: 10px;
+}
+.metric-top {
+  color: #68785f;
+}
+.metric strong {
+  color: #3b583f;
+  font-weight: 600;
+  font-family: var(--heading);
+  font-size: 38px;
+  letter-spacing: -1px;
+  line-height: 1.15;
+}
+.metric-icon {
+  background: #e9efdf;
+  color: #5f7e50;
+  border-radius: 50%;
+}
+.metric small {
+  color: #6b7a63;
+}
+.metric small em {
+  color: #537344;
+}
+.card {
+  background: var(--paper);
+  border-color: #dce1d2;
+  border-radius: 11px;
+  box-shadow: 0 4px 18px #3b5a3a03;
+}
+.card-head p {
+  color: #6f7d67;
+}
+.card-head .link {
+  color: #456b43;
+}
+.chart-foot {
+  border-color: #e3e7d8;
+  color: #728168;
+}
+th {
+  background: #eff2e6;
+  color: #65765c;
+  border-color: #dce2d1;
+}
+td {
+  border-color: #e5e8dc;
+  color: #4d6245;
+}
+td strong {
+  color: #3c553b;
+}
+td small {
+  color: #73836a;
+}
+.table-toolbar select,
+.search {
+  background: #fffef9;
+  border-color: #d7dfca;
+  color: #4d6247;
+}
+.badge.green {
+  background: #e5eedc;
+  color: #476b3a;
+}
+.badge.amber {
+  background: #f3ead8;
+  color: #846532;
+}
+.badge.gray {
+  background: #ecefe3;
+  color: #64735b;
+}
+.badge.red {
+  background: #f4e4dc;
+  color: #995b44;
+}
+.info {
+  background: #edf1e3;
+  color: #5a7050;
+  border: 1px solid #dfe7d1;
+}
+.field {
+  color: #526949;
+}
+.field input,
+.field select,
+.field textarea {
+  background: #fffef9;
+  border-color: #d3ddc6;
+  color: #3e563c;
+}
+.form-card {
+  background: linear-gradient(140deg, #fffdf8 75%, #edf1e655);
+}
+.upload {
+  background: #f1f4e7;
+  border-color: #aaba96;
+}
+.steps {
+  color: #77836e;
+}
+.steps .current {
+  color: #42643c;
+}
+.steps .current b {
+  background: #486d40;
+}
+.steps span b {
+  border-color: #ccd7bd;
+}
+.count-box {
+  background: #ebf0df;
+  color: #5c7650;
+}
+.count-box strong {
+  color: #385c38;
+}
+.success-icon {
+  background: #e3edd8;
+  color: #496c3d;
+}
+.summary {
+  background: #f1f3e8;
+}
+.sample-art {
+  border-color: #ebe8d9;
+}
+.map {
+  background: #e8eddf;
+  border: 1px solid #e0e5d5;
+}
+.map-note {
+  color: #4f6947;
+  background: #fffdf3dc;
+}
+.map button {
+  background: #67835c;
+  border-color: #fffdf0;
+}
+.map button:nth-of-type(2n) {
+  background: #a89b69;
+}
+.map button.selected {
+  box-shadow: 0 0 0 5px #9ea97a55;
+}
+.map .area-detail {
+  color: #4b6342;
+}
+.progress {
+  background: #e0e8d3;
+}
+footer {
+  color: #708065;
+  border-color: #d8dfcc;
+}
+.login {
+  position: relative;
+  overflow: hidden;
+  background: #fcfaf2;
+}
+.login:after {
+  content: "";
+  position: absolute;
+  top: -45px;
+  right: -40px;
+  width: 155px;
+  height: 225px;
+  opacity: 0.24;
+  background: url("../assets/botanical.svg") center/contain no-repeat;
+  pointer-events: none;
+}
+.login h1 {
+  font-family: var(--heading);
+  font-size: 36px;
+}
+.login .brand {
+  font-family: var(--heading);
+}
+@media (min-width: 1450px) {
+  .botanical-hero {
+    min-height: 265px;
+  }
+  .botanical-hero h1 {
+    font-size: 50px;
+  }
+  .hero-illustration {
+    max-width: 390px;
+  }
+}
+@media (max-width: 1100px) {
+  .botanical-hero {
+    padding: 25px;
+  }
+  .botanical-hero h1 {
+    font-size: 37px;
+  }
+  .metric strong {
+    font-size: 33px;
+  }
+  .hero-illustration {
+    width: 39%;
+  }
+}
+@media (max-width: 800px) {
+  #sidebar {
+    background: #fcfaf3f5;
+  }
+  #sidebar:after {
+    display: none;
+  }
+  .brand {
+    font-size: 27px;
+  }
+  .mark {
+    width: 31px;
+    height: 32px;
+  }
+  nav a {
+    min-height: 36px;
+  }
+  h1 {
+    font-size: 33px;
+  }
+  h2 {
+    font-size: 22px;
+  }
+  .botanical-hero {
+    padding: 24px;
+    display: block;
+    min-height: 0;
+  }
+  .botanical-hero .page-intro {
+    width: 100%;
+    max-width: none;
+  }
+  .botanical-hero h1 {
+    font-size: 39px;
+    max-width: 300px;
+  }
+  .botanical-hero .subtitle {
+    max-width: 290px;
+  }
+  .botanical-hero .actions {
+    position: relative;
+    z-index: 2;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .hero-illustration {
+    display: block;
+    width: 75%;
+    max-width: 280px;
+    max-height: 170px;
+    margin: 12px -12px -7px auto;
+  }
+  .botanical-hero:before {
+    top: auto;
+    bottom: -55px;
+    right: -55px;
+    width: 310px;
+    height: 230px;
+  }
+  .botanical-hero:after {
+    top: auto;
+    bottom: 10px;
+    width: 120px;
+    height: 180px;
+  }
+  .metric strong {
+    font-size: 36px;
+  }
+  .page-head:not(.botanical-hero) {
+    padding-bottom: 18px;
+  }
+  .card-head {
+    align-items: flex-start;
+  }
+  .metric small {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+  .metric {
+    padding: 16px;
+  }
+  .login h1 {
+    font-size: 34px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

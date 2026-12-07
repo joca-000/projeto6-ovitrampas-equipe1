@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#365b45" />
+    <meta
+      name="description"
+      content="Ovitra AI: protótipo de contagem assistida e monitoramento de ovitrampas."
+    />
+    <title>Ovitra AI · Monitoramento</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-ovitra.svg" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/identity.css" />
+    <link rel="stylesheet" href="css/refinements.css" />
+    <link rel="stylesheet" href="css/access.css" />
+    <link rel="stylesheet" href="css/map.css" />
+    <link rel="stylesheet" href="css/system-admin.css" />
+    <link rel="stylesheet" href="css/dark-mode.css?v=7" />
+  </head>
+  <body>
+    <aside id="sidebar">
+      <a class="brand" id="brand" href="#"
+        ><img
+          src="assets/logo-ovitra.svg"
+          alt="Ovitra AI — vigilância que cuida"
+          class="brand-logo"
+      /></a>
+      <div class="workspace">
+        <span class="workspace-icon">▦</span>
+        <div>Vigilância ambiental<small>Recife · Pernambuco</small></div>
+        <span>⌄</span>
+      </div>
+      <div class="nav-label" id="nav-label"></div>
+      <nav id="nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="prototype">
+          <span class="live"></span> Ambiente de demonstração
+          <p>Explore os fluxos com dados fictícios.</p>
+        </div>
+        <button class="profile" onclick="signOut()" title="Sair">
+          <img
+            class="avatar profile-photo"
+            id="profile-photo"
+            src="assets/luiza-perfil.png"
+            alt="Foto do perfil fictício de demonstração"
+          /><span id="profile-initial"></span><span id="profile-name"></span
+          ><span class="signout">Sair ↪</span>
+        </button>
+      </div>
+    </aside>
+    <div class="app">
+      <header>
+        <div class="breadcrumb">
+          Vigilância ambiental <span>/</span> <b id="crumb">Visão geral</b>
+        </div>
+        <div class="header-right">
+          <button id="theme-toggle" class="btn theme-toggle" type="button" aria-label="Ativar modo noturno" title="Ativar modo noturno">☾ <span>Modo noturno</span></button>
+          <span class="demo-pill">Protótipo interativo</span
+          ><img
+            class="avatar small profile-photo"
+            id="header-photo"
+            src="assets/luiza-perfil.png"
+            alt="Foto do perfil fictício"
+          />
+        </div>
+      </header>
+      <main id="main"></main>
+      <footer>
+        Ovitra AI
+        <span
+          >Dados demonstrativos · análise por IA simulada · registros neste
+          navegador</span
+        >
+      </footer>
+    </div>
+    <div id="toast" role="status"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script src="js/core.js"></script>
+    <script src="js/auth.js?v=api-only-2"></script>
+    <script src="js/admin.js"></script>
+    <script src="js/system-admin.js"></script>
+    <script src="js/lab.js?v=2"></script>
+    <script src="js/map.js"></script>
+    <script src="js/app.js?v=6"></script>
+  </body>
+</html>

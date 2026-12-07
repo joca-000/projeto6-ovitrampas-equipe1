@@ -7,6 +7,10 @@ fastapi==0.165.0
 uvicorn[standard]==0.54.0
 psycopg[binary]==3.3.9
 redis==8.1.0
+PyJWT==2.10.1
+pwdlib[argon2]==0.2.1
+python-multipart==0.0.20
+ultralytics==8.4.216
 
 # Observabilidade (OpenTelemetry). O "distro" traz o comando
 # opentelemetry-instrument, usado no CMD do Dockerfile. Os pacotes
