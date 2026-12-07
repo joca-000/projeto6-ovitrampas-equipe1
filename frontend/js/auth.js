@@ -42,7 +42,7 @@ const ROLES = {
     ],
   },
 };
-let API_BASE = localStorage.getItem("ovitra-api-base") || "http://localhost:8000";
+let API_BASE = localStorage.getItem("ovitra-api-base") || window.OVITRA_API_BASE || "http://localhost:8000";
 function authMode() { return "api"; }
 async function apiRequest(path, options = {}) {
   const token = sessionStorage.getItem("ovitra-api-token");
